@@ -1,0 +1,7 @@
+# SourceWatch — Agentware 2026 entry
+# Track entered and one-line pitch, per the Agentware brief layout.
+
+[agentware]
+track = "Research & Study"
+pitch = "An unattended agent that watches the public GitHub repos you care about, diffs every new release and commit against its own notes, and writes a dated source brief with links — then stops cleanly on bad input."
+team = "Solo — Rohit Rajput"

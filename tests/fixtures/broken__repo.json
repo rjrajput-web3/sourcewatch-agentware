@@ -1,0 +1,1 @@
+{"releases": [{"id": 1, "tag_name": "v1", "body": "this fixture is deliberately broken JSON — trailing comma and unclosed object",}], "commits": [
