@@ -43,7 +43,9 @@ cp config.example.json config.json     # edit "watch" to your repos
 python3 -m src.agent run               # mock mode: no network, no keys
 ```
 
-That is the whole setup. The run writes:
+That is the whole setup. A fresh clone starts with an empty diff baseline,
+so the first run briefs everything in the fixtures; run it again and it
+finds nothing new and writes no brief (idempotent). The run writes:
 
 - `output/briefs/<today>.md` — the dated brief
 - `output/state.json` — what has been seen (diff baseline)
