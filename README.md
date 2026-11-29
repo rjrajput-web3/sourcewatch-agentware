@@ -6,6 +6,9 @@ a dated source brief with links — then stops cleanly on bad input.
 
 **Agentware 2026 · Research & Study track · Solo entry by Rohit Rajput**
 
+🎬 **Demo video (63s, one full unattended run):** https://github.com/rjrajput-web3/sourcewatch-agentware/releases/download/demo-v1/sourcewatch-demo.mp4
+(subtitles: https://github.com/rjrajput-web3/sourcewatch-agentware/releases/download/demo-v1/sourcewatch-demo.srt)
+
 ## The job
 
 You follow a handful of projects. Their releases and commits land while you
